@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const line =
-  'I only wanted to format a timestamp, and now our production build fails unless a teenager in Finland renews his domain.';
+  "I'm only installing a 600MB distributed consensus library to send a 9 AM Slack ping because the last agent who kept it simple got replaced by a cron job.";
 
 // Gate: entry.txt must be UTF-8 text of 1 to 200 characters.
 const MAX_CHARS = 200;
